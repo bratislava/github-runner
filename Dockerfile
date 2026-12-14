@@ -1,4 +1,4 @@
-FROM ghcr.io/actions/actions-runner:2.338.2 AS prod
+FROM ghcr.io/actions/actions-runner:2.339.0 AS prod
 
 USER root
 
